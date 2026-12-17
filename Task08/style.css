@@ -1,0 +1,197 @@
+/* ===== Базовые стили ===== */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    margin-top: 0;
+    color: #1a202c;
+    font-size: 24px;
+}
+
+/* ===== Форма фильтрации ===== */
+.filter-form {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 25px;
+    background: #edf2f7;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+select,
+button {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+}
+
+select {
+    background: #fff;
+    min-width: 250px;
+}
+
+button {
+    background: #3182ce;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #2b6cb0;
+}
+
+.reset-btn {
+    background: #e2e8f0;
+    color: #4a5568;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reset-btn:hover {
+    background: #cbd5e0;
+}
+
+/* ===== Таблица результатов ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f7fafc;
+    color: #4a5568;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+/* ===== Сообщения ===== */
+.error {
+    background: #fed7d7;
+    color: #9b2c2c;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.no-data {
+    text-align: center;
+    color: #a0aec0;
+    padding: 30px;
+}
+
+/* ===== Навигация ===== */
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+.nav a {
+    color: #3182ce;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.nav a:hover { background: #edf2f7; }
+
+/* ===== Формы ===== */
+.form-row { margin-bottom: 18px; }
+.form-row label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #4a5568;
+}
+.form-row input[type="text"],
+.form-row input[type="date"],
+.form-row input[type="time"],
+.form-row input[type="number"],
+.form-row select {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    background: #fff;
+    box-sizing: border-box;
+}
+.form-row .hint {
+    font-size: 12px;
+    color: #718096;
+    margin-top: 4px;
+}
+.form-actions {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+}
+.checkbox-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 8px;
+    padding: 12px;
+    background: #f7fafc;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+}
+.checkbox-list label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ===== Успех ===== */
+.success {
+    background: #c6f6d5;
+    color: #22543d;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
